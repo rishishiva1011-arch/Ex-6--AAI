@@ -1,7 +1,7 @@
 <H3>NAME : Rishikesh S</H3>
 <H3>REGISTER NO. : 212225240118</H3>
-<H3>EX. NO.8 </H3>
-<H3>DATE: 09/12/2026 </H3>
+<H3>EX. NO. : 8 </H3>
+<H3>DATE : 09/12/2026 </H3>
 <H1 ALIGN =CENTER>Implementation of Semantic ANalysis</H1>
 <H3>Aim: to perform Parts of speech identification and Synonym using Natural Language Processing (NLP) techniques. </H3> 
  <BR>
